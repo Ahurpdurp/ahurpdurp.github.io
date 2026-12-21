@@ -77,12 +77,13 @@ function App() {
             Grab my{" "}
             <a href={resume} download target="_blank" rel="noreferrer">
               resume (PDF)
-            </a>{" "}
-            or find me on{" "}
+            </a>
+            , find me on{" "}
             <a href="https://www.linkedin.com/in/paul-wu/" target="_blank" rel="noreferrer">
               LinkedIn
             </a>
-            .
+            , or email me at{" "}
+            <a href="mailto:j.paul.wu@gmail.com">j.paul.wu@gmail.com</a>.
           </p>
         </section>
 
